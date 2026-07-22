@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" >
+  <!-- Font Awesome for social & UI icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">it,s<span>HURAIRA</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about" class="active">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero / Introduction Section -->
+  <section id="about" class="section hero">
+    <div class="container hero-container">
+      <div class="hero-image">
+        <!-- Temporary Profile Picture Placeholder -->
+        <img src="4.jpeg" alt="Profile Picture Placeholder" id="profile-img" />
+      </div>
+      <div class="hero-text">
+        <span class="badge">Welcome to my space</span>
+        <h1>Hi, I'm <span class="highlight">Creative Developer</span></h1>
+        <h2>Web Development • Graphic Design • Software Engineering</h2>
+        <p>
+          I craft fast, scalable web applications, visually striking graphic designs, and efficient software solutions. Passionate about turning complex ideas into simple, elegant digital experiences.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <p class="section-subtitle">Technologies and tools I specialize in</p>
+
+      <div class="skills-grid">
+        <!-- Web Development Card -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Building responsive, interactive, and modern web interfaces and APIs.</p>
+          <ul class="skill-tags">
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React / Vue</li>
+            <li>Node.js</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+
+        <!-- Graphic Design Card -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3>Graphic Design</h3>
+          <p>Designing compelling visual assets, branding, and user interfaces.</p>
+          <ul class="skill-tags">
+            <li>UI/UX Design</li>
+            <li>Adobe Photoshop</li>
+            <li>Adobe Illustrator</li>
+            <li>Figma</li>
+            <li>Branding & Logos</li>
+          </ul>
+        </div>
+
+        <!-- Software Development Card -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-terminal"></i></div>
+          <h3>Software Dev</h3>
+          <p>Developing clean, modular code, desktop programs, and algorithms.</p>
+          <ul class="skill-tags">
+            <li>C++ / C</li>
+            <li>Python</li>
+            <li>OOP Principles</li>
+            <li>Git & GitHub</li>
+            <li>Data Structures</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects / Work Section (Essential Page Addition) -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+      <p class="section-subtitle">A quick glimpse at some of my recent creations</p>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500" alt="Web App Project" />
+          </div>
+          <div class="project-content">
+            <span class="project-category">Web Development</span>
+            <h3>Interactive Dashboard</h3>
+            <p>A web dashboard featuring real-time data visualizers and dynamic themes.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&q=80&w=500" alt="Graphic Design Project" />
+          </div>
+          <div class="project-content">
+            <span class="project-category">Graphic Design</span>
+            <h3>Brand Identity Concept</h3>
+            <p>Custom logo design, sports graphics, and branding kit visuals.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=500" alt="Software Project" />
+          </div>
+          <div class="project-content">
+            <span class="project-category">Software Dev</span>
+            <h3>Algorithm Visualizer</h3>
+            <p>A desktop application demonstrating sorting and searching logic step-by-step.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <p class="section-subtitle">Have a project or opportunity? Let's talk!</p>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <p>Feel free to reach out for collaborations, freelance work, or just a friendly chat.</p>
+
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>huraira606khan@example.com</span>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>ABBOTTABAD, Country</span>
+          </div>
+
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <input type="text" id="name" required placeholder="Your Name" />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" required placeholder="Your Email" />
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <div id="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
